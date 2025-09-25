@@ -1,0 +1,12 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+input:focus, textarea:focus {
+    outline: none;
+}
+ul {
+    padding-left: 0;
+}
+li {
+    margin-bottom: 0.5rem;
+}
